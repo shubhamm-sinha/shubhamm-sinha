@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shubham%20Sinha&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Software%20Engineer%20%7C%20.NET%20Backend%20Developer&descAlignY=58&descSize=18" width="100%" alt="Shubham Sinha — Senior Software Engineer, .NET Backend Developer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Shubham%20Sinha&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20Software%20Engineer%20%7C%20.NET%20Backend%20Developer&descAlignY=58&descSize=18" width="100%" alt="Shubham Sinha, Senior Software Engineer, .NET Backend Developer"/>
 
 <a href="https://github.com/shubhamm-sinha">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+secure+ASP.NET+Core+Web+APIs;SQL+Server+%26+PostgreSQL+performance;AWS+S3%2C+SQS+%26+Lambda+integrations;Docker%2C+Elasticsearch+%26+observability" alt="Building secure ASP.NET Core Web APIs, SQL Server and PostgreSQL performance, AWS integrations, Docker and observability"/>
@@ -20,7 +20,7 @@ I'm a backend-focused **Senior Software Engineer with 5 years of experience** de
 - 🔭 Building scalable backend systems and RESTful APIs with **ASP.NET Core / .NET 8**
 - 🔐 Implementing **JWT authentication, role-based authorisation, and Azure AD / SSO**
 - ☁️ Integrating **AWS S3, SQS, and Lambda** for storage, messaging, and serverless processing
-- 🗄️ Optimising **SQL Server and PostgreSQL** — stored procedures, functions, Dapper, Entity Framework
+- 🗄️ Optimising **SQL Server and PostgreSQL**, stored procedures, functions, Dapper, Entity Framework
 - 📦 Containerising applications with **Docker** and documenting APIs with **Swagger / OpenAPI**
 - 📊 Adding structured logging and observability with **Serilog and the ELK Stack**
 - 🎓 M.Tech in Computer Science and Engineering
@@ -66,15 +66,15 @@ I'm a backend-focused **Senior Software Engineer with 5 years of experience** de
 ## 🚀 Featured Projects
 
 ### 🩺 [MedXplain AI](https://github.com/shubhamm-sinha/MedXplain-AI)
-Upload a medical lab report PDF and get a plain-language briefing — executive summary, charts, advice, and nearby clinicians, in the language you pick.
+Upload a medical lab report PDF and get a plain-language briefing: executive summary, charts, advice, and nearby clinicians, in the language you pick.
 **Stack:** ASP.NET Core 8 API · PdfPig · MailKit · Groq LLM · React 19 · TypeScript · Vite · Tailwind CSS
 
 ### 📺 [YouTube Transcript Tool](https://github.com/shubhamm-sinha/youtube-transcript-tool)
-Paste a YouTube URL, get a transcript — captions first for speed, Whisper speech-to-text fallback when a video has no captions, with translation and SQLite caching.
+Paste a YouTube URL, get a transcript, captions first for speed, Whisper speech-to-text fallback when a video has no captions, with translation and SQLite caching.
 **Stack:** Python · faster-whisper · yt-dlp · ffmpeg · Docker
 
 ### 🔒 Private Builds
-Production-style systems I'm building privately — a multi-service **PostPilot** platform (API, worker, and web) and an **AWS Lambda video-generation pipeline** (containerised rendering, narration, and media processing). Happy to walk through the architecture in a conversation.
+Production-style systems I'm building privately, including a multi-service **PostPilot** platform (API, worker, and web) and an **AWS Lambda video-generation pipeline** (containerised rendering, narration, and media processing). Happy to walk through the architecture in a conversation.
 
 ## 📌 Currently Focusing On
 
