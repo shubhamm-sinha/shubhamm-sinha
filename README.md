@@ -9,7 +9,6 @@
 <p>
   <img src="https://img.shields.io/badge/Mumbai-India-0f2027?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Mumbai, India"/>
   <img src="https://img.shields.io/badge/Experience-5%20Years-203a43?style=for-the-badge" alt="5 years of experience"/>
-  <img src="https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Certified Cloud Practitioner"/>
 </p>
 
 </div>
