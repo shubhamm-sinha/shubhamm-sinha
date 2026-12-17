@@ -85,17 +85,6 @@ Production-style systems I'm building privately — a multi-service **PostPilot*
 - Centralised logging and observability with the **ELK Stack**
 - Deepening **system design and backend architecture** skills
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=shubhamm-sinha&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Shubham's GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shubhamm-sinha&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
-
-<img src="https://streak-stats.demolab.com?user=shubhamm-sinha&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-
-</div>
-
 ## 🤝 Let's Connect
 
 <div align="center">
