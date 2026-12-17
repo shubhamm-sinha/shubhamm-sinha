@@ -23,7 +23,7 @@ I'm a backend-focused **Senior Software Engineer with 5 years of experience** de
 - 🗄️ Optimising **SQL Server and PostgreSQL**, stored procedures, functions, Dapper, Entity Framework
 - 📦 Containerising applications with **Docker** and documenting APIs with **Swagger / OpenAPI**
 - 📊 Adding structured logging and observability with **Serilog and the ELK Stack**
-- 🎓 M.Tech in Computer Science and Engineering
+- 🎓 MSc in Computer Science, VIVA College, Mumbai University
 - 📍 Based in Mumbai, India
 
 ## 🧭 What I Do Best
@@ -96,6 +96,9 @@ Production-style systems I'm building privately, including a multi-service **Pos
 </a>
 <a href="https://github.com/shubhamm-sinha">
   <img src="https://img.shields.io/badge/GitHub-shubhamm--sinha-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+</a>
+<a href="https://shubhamsinha.netlify.app/">
+  <img src="https://img.shields.io/badge/Portfolio-shubhamsinha.netlify.app-00AD9F?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio website"/>
 </a>
 
 ⭐ *I'm continuously building projects that demonstrate strong backend engineering. Explore my repositories to see what I'm working on.*
